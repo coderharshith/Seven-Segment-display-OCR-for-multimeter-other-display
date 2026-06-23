@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+imgs/
+digit_dataset/
+*.csv
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
